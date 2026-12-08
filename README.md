@@ -1,5 +1,2 @@
-# Separated
+Moved to [https://gitlab.com/system-f/code/separated](https://gitlab.com/system-f/code/separated)
 
-ya gotta keep em separated
-
-![CSIRO's Data61 Logo](https://raw.githubusercontent.com/qfpl/assets/master/data61-transparent-bg.png)
